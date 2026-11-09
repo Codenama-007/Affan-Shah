@@ -66,7 +66,7 @@ export default function ContactPage() {
                 Send a message
               </h2>
               <p className="font-mono text-[0.58rem] uppercase tracking-[0.12em] text-dim">
-                Usually answered in 1–2 days
+                Goes to my inbox
               </p>
             </div>
             <div className="mt-6">

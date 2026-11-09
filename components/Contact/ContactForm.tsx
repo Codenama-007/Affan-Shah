@@ -177,7 +177,7 @@ export default function ContactForm() {
           Or email{" "}
           <a
             href={`mailto:${site.email}`}
-            className="text-foreground underline decoration-line underline-offset-4 transition-colors hover:text-amber hover:decoration-amber"
+            className="normal-case text-foreground underline decoration-line underline-offset-4 transition-colors hover:text-amber hover:decoration-amber"
           >
             {site.email}
           </a>
