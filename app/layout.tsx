@@ -1,12 +1,16 @@
 import type { Metadata } from "next";
+import dynamic from "next/dynamic";
 import { IBM_Plex_Mono, IBM_Plex_Sans } from "next/font/google";
 import "./globals.css";
 import SmoothScroll from "@/components/SmoothScroll";
-import ScrollAnimations from "@/components/Effects/ScrollAnimations";
 import PageTransitionObserver from "@/components/Transitions/PageTransitionObserver";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import CRTOverlay from "@/components/Effects/CRTOverlay";
+
+const ScrollAnimations = dynamic(
+  () => import("@/components/Effects/ScrollAnimations")
+);
 
 const ibmPlexMono = IBM_Plex_Mono({
   variable: "--font-ibm-plex-mono",
