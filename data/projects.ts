@@ -30,7 +30,7 @@ export const projects: Project[] = [
       "An AI-powered travel planning agent built with LangGraph, combining conversational interaction, tool-based research, and stateful workflow orchestration.",
     categories: ["AI / ML", "Agentic AI"],
     technologies: ["Python", "LangGraph", "LangChain", "Ollama", "Tavily"],
-    status: "IN_PROGRESS",
+    status: "LIVE",
     demoUrl: "https://client-server-bay.vercel.app",
     sourceUrl: "https://github.com/Codenama-007/TripPilotAI",
     featured: true,
